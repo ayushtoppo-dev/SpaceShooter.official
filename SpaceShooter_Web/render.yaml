@@ -1,9 +1,0 @@
-# One-click hosting on render.com (free plan): serves the game AND the multiplayer rooms.
-services:
-  - type: web
-    name: space-shooter
-    runtime: node
-    plan: free
-    buildCommand: echo "nothing to build"
-    startCommand: node server/server.js
-    healthCheckPath: /healthz
