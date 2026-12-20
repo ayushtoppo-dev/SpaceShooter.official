@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06061a"><title>Get Space Shooter</title>
+<link rel="icon" href="icons/icon-192.png">
+<style>
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;box-sizing:border-box;
+background:radial-gradient(circle at 30% 20%,#2a1f6e,#06061a 60%);color:#eef0ff;font-family:ui-rounded,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
+img{width:96px;height:96px;border-radius:22px}h1{margin:0;font-size:32px;letter-spacing:.08em}
+a.btn{display:inline-block;padding:16px 28px;border-radius:16px;font-weight:800;font-size:18px;color:#fff;text-decoration:none;background:linear-gradient(135deg,#2cc9f5,#7c5cff);box-shadow:0 8px 24px rgba(124,92,255,.4)}
+a.alt{background:rgba(255,255,255,.1);box-shadow:none;border:1px solid rgba(135,150,255,.3)}
+ol{text-align:left;max-width:380px;color:#b9bfe6;line-height:1.55;padding-left:20px;margin:6px 0}small{color:#8e94c0;max-width:380px}
+</style></head><body>
+<img src="icons/icon-512.png" alt=""><h1>SPACE SHOOTER</h1>
+<p style="margin:0;color:#b9bfe6">Single player, co-op and duels for up to 5 pilots.</p>
+<a class="btn" id="apk" href="#">⬇ Download for Android (APK)</a>
+<a class="btn alt" href="./">▶ Play in your browser</a>
+<ol><li>Tap the download button and open the file.</li><li>If Android asks, allow installs from this source (Settings → Allow).</li>
+<li>If Play Protect warns, tap <b>Install anyway</b> - the game is not from the Play Store.</li><li>iPhone: open the browser link in Safari → Share → <b>Add to Home Screen</b>.</li></ol>
+<small>Tip: on Android you can also open the browser link in Chrome → menu → Install app. No download needed.</small>
+<script type="module">import { CONFIG } from "./js/config.js"; document.getElementById("apk").href = CONFIG.APK_URL || "#";</script>
+</body></html>
