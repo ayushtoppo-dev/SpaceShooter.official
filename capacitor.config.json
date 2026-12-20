@@ -1,0 +1,6 @@
+{
+  "appId": "org.spaceshooter.game",
+  "appName": "Space Shooter",
+  "webDir": "web",
+  "server": { "androidScheme": "https" }
+}
