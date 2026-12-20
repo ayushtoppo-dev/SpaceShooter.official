@@ -1,0 +1,73 @@
+SPACE SHOOTER - LICENSE
+
+Copyright (c) 2026 ayushtoppo-dev. All rights reserved.
+
+This license applies to the game "Space Shooter" (the website, the Android app/APK,
+the source code, and the original art, sounds and text made for it), referred to
+below as "the Game". By installing, playing, or sharing the Game you accept it.
+
+
+1. WHAT YOU MAY DO (free of charge)
+
+   a) Install and play the Game on your own devices - in a web browser, as an
+      installed web app, or as the Android APK.
+   b) Share links to the Game's website, its download page, or its official
+      GitHub Release page with other people.
+   c) Give other people the unmodified, official APK file for free, as long as
+      you pass on this license file or a link to it with the APK.
+
+
+2. WHAT YOU MAY NOT DO without written permission
+
+   a) Sell, rent, or charge money for the Game or any copy of it, include it in a
+      paid bundle, or make money from it (for example by adding ads).
+   b) Modify, decompile, or reverse engineer the Game, or build another product
+      from it, except where the law gives you that right regardless of this license.
+   c) Re-publish the Game (the website, the APK, or the source code) under another
+      name or as your own work - including on app stores or other websites.
+   d) Remove or change copyright and license notices.
+   e) Use the name "Space Shooter" or its icon to make a copy or modified version
+      look like the official Game.
+
+
+3. SOURCE CODE
+
+   The source code is visible on GitHub so that people can read it and learn from
+   it. Anyone may view and fork it on GitHub as allowed by GitHub's Terms of
+   Service. Beyond that, no right to copy, reuse, or distribute the source code is
+   granted by this license.
+
+
+4. THIRD-PARTY MATERIALS
+
+   The Game uses open-source software (for example the Capacitor framework, which
+   is MIT licensed, and Android libraries licensed under Apache-2.0). It may also
+   contain pictures or sounds made by other people. All of these remain under
+   their own licenses, which this license does not change.
+
+
+5. NO WARRANTY
+
+   THE GAME IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, AND NON-INFRINGEMENT. Saved progress, coins, and online
+   multiplayer are not guaranteed and may be lost or stop working at any time.
+
+
+6. LIMITATION OF LIABILITY
+
+   TO THE FULLEST EXTENT ALLOWED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE GAME
+   OR ITS USE.
+
+
+7. ENDING THIS LICENSE
+
+   Your rights under this license end automatically if you break any of its
+   terms. You may stop at any time by deleting the Game.
+
+
+8. CONTACT
+
+   To ask for permission to do something this license does not allow, contact the
+   author through the GitHub profile "ayushtoppo-dev" or the repository's Issues page.
